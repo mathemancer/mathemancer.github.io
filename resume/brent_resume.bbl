@@ -10,4 +10,20 @@ A.~Brandt, B.~Moran, K.~Nepal, F.~Pfender, and D.~Sigler.
 \newblock Local gap colorings from edge labelings.
 \newblock {\em Australasian Journal of Combinatorics}, 65(3), 2016.
 
+\bibitem{moran:janeausten}
+B.~Moran and B.~V{\'e}zina.
+\newblock Artificial intelligence and creativity: Can machines write like
+  {Jane} {Austen}?
+\newblock
+  \url{https://creativecommons.org/2020/08/10/can-machines-write-like-jane-austen/},
+  2020.
+
+\bibitem{moran:aicreativity}
+B.~Moran and B.~V{\'e}zina.
+\newblock Artificial intelligence and creativity: Why we're against copyright
+  protection for {AI}-generated output.
+\newblock
+  \url{https://creativecommons.org/2020/08/10/no-copyright-protection-for-ai-generated-output},
+  2020.
+
 \end{thebibliography}

@@ -16,38 +16,121 @@
 
 \begin{document}
 \noindent
-\begin{minipage}[b][1cm]{.7\textwidth}
-  \Huge\textbf{Brent Moran} \\
-  \normalsize\emph{Data Engineering \& Analytics}
-\end{minipage}
-\begin{minipage}[b][1cm]{.4\textwidth}
+\begin{minipage}[b]{.6\textwidth}
+  \raggedright
+  {\fontsize{30}{34}\selectfont\bfseries Brent Moran}\\[3pt]
+  {\fontsize{13}{16}\selectfont\itshape Data Engineering \& Open Source}
+\end{minipage}\hfill
+\begin{minipage}[b]{.36\textwidth}
   \raggedleft
   \ttfamily
   \href{mailto:brentmoran@gmail.com}{brentmoran@gmail.com} \\
-  \href{https://github.com/mathemancer}{github.com/mathemancer}
+  \href{https://mathemancer.com}{mathemancer.com} \\
+  \href{https://github.com/mathemancer}{github.com/mathemancer} \\
+  Hong Kong
 \end{minipage}
 
-\subsection*{Relevant Work Experience \hrulefill}
+\subsection*{Work Experience \hrulefill}
 
 \begin{itemize}
-  \item[\bbull] \textbf{Engineer}
-        \emph{Center of Complex Interventions}, Remote \brentfill{} 2020-now\\
-    Providing database engineering and know-how to the Mathesar project.
-  \item[\bbull] \textbf{Senior Data Engineer} \emph{Creative Commons},
-    Remote \brentfill{} 2019-2020\\
-    Development and maintenance of data pipelines to support CC Search, a media
-    search engine.  Research into impact of organizations using CC licenses.
-    Maintainer of CC Catalog project.  Lead internships related to all of the
-    above.
-  \item[\bbull] \textbf{Full Stack Developer} \emph{Metronom GmbH},
+  \item[\bbull] \textbf{Technical Strategy Lead}
+    \href{https://mathesar.org}{\emph{Mathesar Foundation}},
+    Remote \brentfill{} 2025-now \\
+    \textbf{Founding Engineer} \brentfill{} 2021-25 \\
+    One of two original developers of Mathesar.  Conducted initial research and
+    interviews to define the project as an open-source UI for PostgreSQL. Helped
+    the project grow to more than 5k
+    \href{https://github.com/mathesar-foundation/mathesar}{GitHub} stars and 160
+    contributors. Mentored two
+    \href{https://summerofcode.withgoogle.com/archive/2022/organizations/mathesar}
+    {Google Summer of Code} projects in 2022 and one
+    \href{https://summerofcode.withgoogle.com/archive/2023/organizations/mathesar}
+    {GSoC} project in 2023. Participated in hiring staff.  Formalized Technical
+    Strategy Lead role in 2025 as the team grew, and the project engaged with
+    external partners such as the
+    \href{https://github.com/open-source/github-secure-open-source-fund}
+    {GitHub Secure Open Source Fund}. Continuing to work with the CEO to
+    maintain and promote the project.\\
+    Note: The \emph{Mathesar Foundation} was formerly
+    \href{https://centerofci.org}{\emph{Center of Complex Interventions}}.
+  \item[\bbull] \textbf{Co-founder \& Chief Technical Officer}
+    \href{https://typographtech.com}{\emph{Typograph Tech}},
+    Hong Kong \brentfill{} 2021-now \\
+    Leading technical direction of the company, defining and starting new
+    projects and initiatives, finding and securing funding sources. Creating and
+    improving data pipelines, data models, and platform integrations for clients.
+
+  \item[\bbull] \textbf{Senior Data Engineer}
+    \href{https://creativecommons.org}{\emph{Creative Commons}},
+    Remote \brentfill{} 2019-20\\
+    Developed and maintained data pipelines to support CC Search, a media search
+    engine (now \href{https://openverse.org/}{Openverse}, a WordPress project).
+    Maintained CC Catalog project to ingest and catalog metadata on hundreds of millions of images from third-party APIs and Common Crawl into PostgreSQL. Mentored three
+    \href{https://summerofcode.withgoogle.com/archive/2020/organizations/5450793232105472}
+    {Google Summer of Code} projects. Led an internship in partnership with
+    \href{https://cdss.berkeley.edu/fall-2020-discovery-project/cc-linked-commons-graph-analysis}
+    {UC Berkeley} to analyze the Linked Commons graph and measure the impact of
+    CC licenses and their adopters.  Advised CC's policy team on technical
+    aspects of AI, informing their
+    \href{https://www.wipo.int/export/sites/www/about-ip/en/artificial_intelligence/conversation_ip_ai/pdf/ngo_creative_commons.pdf}{statement to the World Intellectual Property Organization on artificial intelligence and copyright}. Co-authored CC's article series about AI and creativity.
+  \item[\bbull] \textbf{Full Stack Developer} \emph{METRO-NOM GmbH (unit of METRO AG)},
     Berlin \brentfill{} 2018-19\\
-    Implementation and maintenance of an internal web app for professional
-    users. Development and improvement of pricing algorithms. Implementation of
-    data pipeline in GCP.
-  \item[\bbull] \textbf{Big Data Engineer \& Analyst} \emph{Haensel AMS
-    GmbH}, Berlin \brentfill{} 2017-18\\
-    Data analysis, Python development, and development on the AWS cloud.
-    Set up and test different algorithms.
+    Built features extending an internal CRM web app used by salespeople across
+    multiple countries to plan and log sales visits on the go. Joined pricing
+    team for mathematics background. Served as a liaison between the data
+    science team developing Key Value Item detection algorithms and the
+    engineering team implementing those algorithms. Extended PySpark and Scala
+    Spark pipelines that ingested terabytes of point-of-sale data from stores
+    across entire countries, and computed statistics to detect Key Value Items
+    and drive other pricing algorithms. Migrated the pipeline from METRO's
+    internal cloud to GCP for cost and scale reasons. Built features of the
+    internal pricing app exposing pipeline predictions and reports to pricing
+    managers.
+  \item[\bbull] \textbf{Big Data Engineer \& Analyst}
+    \href{https://haensel-ams.com/}{\emph{Haensel AMS GmbH}}, Berlin
+    \brentfill{} 2017-18\\
+    Participated in the design and implementation of a serverless ETL
+    pipeline composed of AWS Lambda functions and Athena queries, controlled and
+    sequenced by an AWS Step Function.  Designed, implemented, and deployed to
+    production a serverless, AI-driven API allowing a client website to provide
+    dynamic content based on a user's past behavior. Prototyped a cross-device
+    user-profile association algorithm based on graph clustering.
+\end{itemize}
+
+\subsection*{Products and Open Source \hrulefill}
+\begin{itemize}
+  \item[\bbull] \href{https://healthcheckit.com}{\textbf{Healthcheck IT}}
+    \brentfill{} 2026-now \\
+    Designed, built, and currently operate a health monitor for URLs.  Compared
+    to a typical competitor, Healthcheck IT is simpler to use, aimed at
+    less-technical teams. Key features are ease of setup and the ``Big Board''
+    mode, which is a hands-free display of service health designed for a wall TV
+    in the office. For paid users, the app also checks from multiple regions
+    (North America, Europe, and Asia) and displays them in a clear fashion to
+    enable immediate action.
+  \item[\bbull] \href{https://github.com/typographtech/notimux}{\textbf{Notimux}}
+    \brentfill{} 2026-now \\
+    Building an open source, agent-friendly notification muxer. Notimux receives
+    notifications via webhook, and delivers them to authorized agents via the
+    new (finalized November 2026) MCP Events extension. This enables a smoother,
+    more efficient way to wake agents to perform some action (e.g., triage) upon
+    receipt of a notification so they can act as a competent secretary.
+    Conformance-graded against the official SEP-3415 suite.
+\end{itemize}
+
+\subsection*{Technical Skills \hrulefill}
+\begin{itemize}
+  \item[\bbull] \textbf{Programming:} Python, Apache Spark (PySpark/Scala),
+    Golang, JavaScript
+  \item[\bbull] \textbf{Agentic Systems:} Hermes, OpenCode
+  \item[\bbull] \textbf{Local Model Deployment:} LLMs via Ollama, Diffusion
+    models and others via ComfyUI
+  \item[\bbull] \textbf{Querying:} PostgreSQL, AWS Athena, Google BigQuery
+  \item[\bbull] \textbf{Cloud Providers:} Amazon Web Services, Google
+    Cloud Platform, Microsoft Azure
+  \item[\bbull] \textbf{Operating Systems:} Linux, MacOS
+  \item[\bbull] \textbf{Other:} bash, Git, Apache Airflow, Docker, Kubernetes,
+    \LaTeX
 \end{itemize}
 
 \subsection*{Education \hrulefill}
@@ -64,94 +147,11 @@
     Studied music composition and analysis
 \end{itemize}
 
-\subsection*{Interesting Projects \hrulefill}
-\begin{itemize}
-  \item[\bbull] \textbf{Linked Commons Graph Analysis} \brentfill{} 2020-now\\
-    Leading an internship to determine impact of CC licenses as well as
-    organizations which use them from the
-    \href{http://dataviz.creativecommons.engineering/}{Linked Commons} graph
-    data set.
-  \item[\bbull] \textbf{CC Catalog}
-    \href{https://github.com/creativecommons/cccatalog}{(Click for Github repo)}
-    \brentfill{} 2019-now\\
-    Maintaining the CC Catalog project to gather and index metadata about
-    hundreds of millions of images from 3rd party APIs as well as Common Crawl.
-    The metadata is then transformed, cleaned, and loaded into a PostgreSQL DB
-    for use in CC Search.
-  \item[\bbull] \textbf{KVI Recommendations on GCP} \brentfill{} 2019\\
-    Extended a data processing job to choose appropriate Key Value Items for
-    special competitor-based pricing strategies.  Migrated processing job from
-    internal cloud solution to GCP.
-  \item[\bbull] \textbf{Dynamic content via AI} \brentfill{} 2018\\
-    Designed, implemented, and deployed to production a serverless, AI-driven API
-    allowing a client website to provide dynamic content to a user based on
-    that user's past behavior.
-  \item[\bbull] \textbf{ETL Pipeline on AWS} \brentfill{} 2017\\
-    Participated in the design and implementation of a serverless ETL
-    (Extract, Transform, and Load) pipeline composed of AWS Lambda
-    functions and Athena Queries (started by Lambda functions in most
-    cases), controlled and sequenced by a finite state machine (AWS Step
-    Function).
-  \item[\bbull] \textbf{Social Dynamics Simulation (2015):}
-    Designed and implemented a simulation of turnover (churn) present in
-    a fictional company, for the purposes of analyzing the effect
-    different hiring/promotion/firing policies have on employee outcomes
-    in a hierarchical corporate setting.
-  \item[\bbull] \textbf{Network influence analysis (2014):}
-    Designed and implemented a web crawling program in order to generate
-    citation networks from data on MathSciNet. Analyzed these networks in order
-    to measure the academic influence of various mathematics papers.
-  \item[\bbull] \textbf{Cellular automata (2014):}
-    Designed and implemented a simulation of world urbanization consisting of a
-    cellular automaton underlying an agent-based simulation.
-\end{itemize}
-
-\subsection*{Technical Skills \hrulefill}
-\begin{itemize}
-  \item[\bbull] \textbf{Programming:}  Python, PySpark, Golang,
-    JavaScript, Java (Spring Boot), Scala (Play)
-  \item[\bbull] \textbf{Querying:} PostgreSQL, MySQL, AWS Athena, Google
-    BigQuery
-  \item[\bbull] \textbf{Cloud Providers:} Amazon Web Services, Google
-    Cloud Platform
-  \item[\bbull] \textbf{Operating Systems:}  Linux, MacOS
-  \item[\bbull] \textbf{Other:}  bash, Git, Apache Airflow, Docker, Kubernetes,
-    Redis, Jenkins, \LaTeX
-\end{itemize}
-
-
-\subsection*{Conference Talks \hrulefill}
-\begin{itemize}
-  \item[\bbull] \textbf{Joint Mathematics Meetings:}
-    San Antonio, Texas \brentfill{} 2015 \\
-    \emph{Ramsey-Minimal Saturation Number for Families of Stars}
-
-  \item[\bbull] \textbf{MAA Mathfest:}
-    Portland, Oregon \brentfill{} 2014 \\
-    \emph{The 1-Relaxed Modular Edge-sum Labeling Game}
-
-  \item[\bbull] \textbf{PPRUMC:}
-    Colorado Springs, Colorado \brentfill{} 2014 \\
-    \emph{Ramsey-Minimal Saturation Number for Families of Stars}
-\end{itemize}
-
 \begingroup
 \renewcommand{\section}[2]{\subsection#1{#2}}%
-\nocite{brandt:local,butler:forest}
+\nocite{brandt:local,butler:forest,moran:aicreativity,moran:janeausten}
 \bibliographystyle{plain}
 \bibliography{cvbib.bib}
 \endgroup
-
-\subsection*{Other Research Experience \hrulefill} 
-
-\begin{itemize}
-  \item[\bbull] \textbf{Willamette Valley REU-RET Consortium for
-    Mathematics Research} \\
-    \emph{1-Relaxed Modular Edge-sum Labeling Game Number}
-    Supervised by Charles Dunn and Jennifer Nordstrom of Linfield
-    College, during this REU in competitive graph coloring, we developed
-    a new graph labeling scheme based on modular arithmetic, and proved
-    a number of results regarding our scheme.
-\end{itemize}
 
 \end{document}
