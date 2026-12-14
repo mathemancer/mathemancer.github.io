@@ -19,6 +19,9 @@ menus:
     - name: "Blog"
       pageRef: "/blog/"
       weight: 10
+    - name: "Resume (pdf)"
+      url: "/resume.pdf"
+      weight: 20
 
 markup:
   goldmark:
